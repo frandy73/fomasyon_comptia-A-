@@ -1,0 +1,7 @@
+{
+  "name": "Siksè A+ : Fòmasyon CompTIA",
+  "description": "Pwogram konplè 12 semèn pou sètifikasyon CompTIA A+. Mòd offline, kou entèlijan (AI), ak TP vityèl an Kreyòl.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
